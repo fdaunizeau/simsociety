@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Engine/">
+    <Project Path="src/SimSociety.Engine/SimSociety.Engine.csproj" Id="c7174ca0-e64f-4814-ba84-a247c82f5e1f" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="clean.cmd" />
+    <File Path="Directory.Build.props" />
+    <File Path="global.json" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/Application/">
+    <Project Path="src/SimSociety/SimSociety.csproj" />
+  </Folder>
+</Solution>

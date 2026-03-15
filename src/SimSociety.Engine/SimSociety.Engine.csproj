@@ -1,0 +1,10 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SimSociety Engine library</Description>
+    <PackageId>SimSociety.Engine</PackageId>
+    <PackageTags>SimSociety;Engine</PackageTags>
+    <RootNamespace>SimSociety</RootNamespace>
+  </PropertyGroup>
+
+</Project>
