@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\SimSociety.Engine\SimSociety.Engine.csproj" />
+    <ProjectReference Include="..\SimSociety.Simulation\SimSociety.Simulation.csproj" />
   </ItemGroup>
   
   <ItemGroup>

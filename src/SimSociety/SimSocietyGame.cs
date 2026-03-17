@@ -3,6 +3,7 @@ using Microsoft.Extensions.Options;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
+using SimSociety.Simulation;
 
 namespace SimSociety;
 
@@ -15,6 +16,8 @@ public class SimSocietyGame : Game
     private readonly GraphicsDeviceManager _graphicsDeviceManager;
 
     private RasterizerState _rasterizerState = null!;
+
+    private World _world = null!;
 
     public SimSocietyGame(ILogger<SimSocietyGame> logger, IOptions<SimSocietyGameOptions> optionsAccessor)
     {
@@ -36,6 +39,8 @@ public class SimSocietyGame : Game
 
         Content.RootDirectory = "Content";
         IsMouseVisible = true;
+
+        _world = new World(64, 64, 1.0f);
     }
 
     protected override void Initialize()
@@ -60,6 +65,8 @@ public class SimSocietyGame : Game
         {
             Exit();
         }
+
+        _world.Update(gameTime.ElapsedGameTime);
 
         base.Update(gameTime);
     }

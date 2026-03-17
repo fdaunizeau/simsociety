@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SimSociety Core library</Description>
+    <PackageId>SimSociety.Core</PackageId>
+    <PackageTags>SimSociety;Core</PackageTags>
+    <RootNamespace>SimSociety</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SimSociety.System\SimSociety.System.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <NoWarn>IDE0130</NoWarn>
+  </PropertyGroup>
+
+</Project>

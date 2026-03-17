@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SimSociety Simulation library</Description>
+    <PackageId>SimSociety.Simulation</PackageId>
+    <PackageTags>SimSociety;Simulation</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SimSociety.Core\SimSociety.Core.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,6 +1,13 @@
 <Solution>
+  <Folder Name="/Application/">
+    <Project Path="src/SimSociety/SimSociety.csproj" DefaultStartup="true" />
+  </Folder>
   <Folder Name="/Engine/">
-    <Project Path="src/SimSociety.Engine/SimSociety.Engine.csproj" Id="c7174ca0-e64f-4814-ba84-a247c82f5e1f" />
+    <Project Path="src/SimSociety.Simulation/SimSociety.Simulation.csproj" Id="a7f84583-d7ec-46b5-ac25-822b2781d2de" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="src/SimSociety.Core/SimSociety.Core.csproj" Id="65cdaed9-a050-4ba2-95ef-0c5e71d9990f" />
+    <Project Path="src/SimSociety.System/SimSociety.System.csproj" Id="443c2123-9398-4b30-a3bf-973257ac580d" />
   </Folder>
   <Folder Name="/Solution Items/">
     <File Path=".editorconfig" />
@@ -10,8 +17,5 @@
     <File Path="Directory.Build.props" />
     <File Path="global.json" />
     <File Path="README.md" />
-  </Folder>
-  <Folder Name="/Application/">
-    <Project Path="src/SimSociety/SimSociety.csproj" />
   </Folder>
 </Solution>

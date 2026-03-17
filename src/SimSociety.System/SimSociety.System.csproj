@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>SimSociety System library</Description>
+    <PackageId>SimSociety.System</PackageId>
+    <PackageTags>SimSociety;System</PackageTags>
+    <RootNamespace>SimSociety</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <NoWarn>IDE0130</NoWarn>
+  </PropertyGroup>
+
+</Project>
